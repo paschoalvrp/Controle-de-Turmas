@@ -36,3 +36,7 @@ Publicar para o GitHub
 https://github.com/paschoalvrp/Controle-de-Turmas.git
 
 dados do GitHub usuário: paschoalvrp email:dompaschoal@gmail.com
+
+
+Deixe minha aplicação responsiva e faça o pwa         >>>> para converter para APP de celular
+adicione no roda pé 

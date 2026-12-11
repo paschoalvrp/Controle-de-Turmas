@@ -97,9 +97,9 @@ export function App() {
 
   if (usuario) {
     return (
-      <div className="min-h-screen bg-slate-50">
+      <div className="flex min-h-screen flex-col bg-slate-50">
         <header className="border-b border-slate-200 bg-white">
-          <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+          <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-4 py-4 sm:px-6">
             <div className="flex items-center gap-3">
               <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-blue-600 text-white shadow-sm">
                 <FolderCheck className="h-5 w-5" />
@@ -129,7 +129,7 @@ export function App() {
           </div>
         </header>
 
-        <main className="mx-auto max-w-5xl px-6 py-8">
+        <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:px-6 sm:py-8">
           {screen === 'menu' && (
             <>
               <div className="mb-8 rounded-xl border border-blue-100 bg-white p-6 shadow-sm">
@@ -276,6 +276,10 @@ export function App() {
             />
           )}
         </main>
+
+        <footer className="border-t border-slate-200 bg-white py-4 text-center text-xs text-slate-500 px-4">
+          Desenvolvido por <strong className="text-slate-700">Vanderson Real Paschoal</strong> · SN75841 · dompaschoal@gmail.com
+        </footer>
       </div>
     );
   }
@@ -347,6 +351,10 @@ export function App() {
             </button>
           </form>
         </div>
+
+        <footer className="mt-8 text-center text-xs text-slate-500">
+          Desenvolvido por <strong className="text-slate-700">Vanderson Real Paschoal</strong> · SN75841 · dompaschoal@gmail.com
+        </footer>
       </div>
     </div>
   );
