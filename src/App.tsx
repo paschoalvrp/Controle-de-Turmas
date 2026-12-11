@@ -278,7 +278,15 @@ export function App() {
         </main>
 
         <footer className="border-t border-slate-200 bg-white py-4 text-center text-xs text-slate-500 px-4">
-          Desenvolvido por <strong className="text-slate-700">Vanderson Real Paschoal</strong> · SN75841 · dompaschoal@gmail.com
+          Desenvolvido por <strong className="text-slate-700">Vanderson Real Paschoal</strong> ·{' '}
+          <a
+            href="https://github.com/paschoalvrp/Controle-de-Turmas"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-blue-600 hover:underline"
+          >
+            GitHub (@paschoalvrp)
+          </a>
         </footer>
       </div>
     );
@@ -353,7 +361,15 @@ export function App() {
         </div>
 
         <footer className="mt-8 text-center text-xs text-slate-500">
-          Desenvolvido por <strong className="text-slate-700">Vanderson Real Paschoal</strong> · SN75841 · dompaschoal@gmail.com
+          Desenvolvido por <strong className="text-slate-700">Vanderson Real Paschoal</strong> ·{' '}
+          <a
+            href="https://github.com/paschoalvrp/Controle-de-Turmas"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-blue-600 hover:underline"
+          >
+            GitHub (@paschoalvrp)
+          </a>
         </footer>
       </div>
     </div>
