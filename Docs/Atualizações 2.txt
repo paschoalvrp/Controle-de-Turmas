@@ -1,0 +1,38 @@
+dentro do campo administrador do sistema ter o campo para fazer a manutenção da turma excluir turma ou voltar status independente do usuário ter também um campo com os logs de ocorrências ou alterações feitas com todos os dados.
+nome do usuário;
+curso;
+turma;
+data e horário da alteração;
+observação
+
+
+para o perfil de operador liberar todos os campos com exceção do campo de Administrador do sistema 
+
+
+solicito alterar conforme comandos abaixo:
+
+
+No fluxo (**Sistema SGSET**) alterar para 13 etapas, alterando as nomenclaturas também e iniciando com Matricula Provisória:
+  `[ Matricula Provisória ] [ Iniciar Turma ] [ Matricula Definitiva ] [ Impressão Diário ] [ Validação OPP ] [ Assinatura Docente ] [ Finalização ] [ Impressão da RMRF ] [validação da Turma ] [ Assinatura CAF ] [ Assinatura Diretor ] [ Arquivo Armário ] [ Arquivo Inativo ] `
+
+
+No fluxo (**Documentos**) alterar para 5 etapas alterando as nomenclaturas também e iniciando com Conferência e Assinatura:
+  `[ Conferência e Assinatura ] [ Assinatura CAF ] [ Assinatura Diretor ] [ Arquivo Armário ] [ Arquivo Inativo ]
+
+
+
+na tela de autenticação do sistema **Controle de Turmas** alterar a nomenclatura para **Controle de Turmas** Rastreabilidade de Documentos e Sistema SGSET. 
+
+na Tela de Login alterar Campo de `Sn` para Identificação (Sn)
+
+
+no Campo Total de turmas cadastradas alterar para Total de Turmas Cadastradas
+
+
+
+
+Publicar para o GitHub
+
+https://github.com/paschoalvrp/Controle-de-Turmas.git
+
+dados do GitHub usuário: paschoalvrp email:dompaschoal@gmail.com
